@@ -175,4 +175,4 @@ spec:
       - cloudkms.googleapis.com
     providerVersions:
       - source: hashicorp/google
-        version: ">= 6.46, < 8"
+        version: ">= 6.46, < 9"
