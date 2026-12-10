@@ -8,6 +8,14 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## [0.2.0](https://github.com/GoogleCloudPlatform/terraform-google-certificate-authority-service/compare/v0.1.4...v0.2.0) (2026-12-10)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to &lt; 9 ([91f5404](https://github.com/GoogleCloudPlatform/terraform-google-certificate-authority-service/commit/91f5404716281a238e4058e9bd65bb44ef6afcf7))
+* **deps:** Update Terraform Google Provider to &lt; 9 ([2d27e88](https://github.com/GoogleCloudPlatform/terraform-google-certificate-authority-service/commit/2d27e885f26806777e3c904c1ae27f0a7cc37dda))
+
 ## [0.1.4](https://github.com/GoogleCloudPlatform/terraform-google-certificate-authority-service/compare/v0.1.3...v0.1.4) (2026-06-04)
 
 
